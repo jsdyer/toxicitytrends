@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "toxicitytrends",
+  "title": "Toxicity Trends",
+  "description": "Compare quarterly opioid and stimulant harms by region. See how deaths, hospital stays, emergency visits and EMS responses changed, with separate B.C. call counts.",
+  "category": "explorers",
+  "tags": [
+    "overdose",
+    "opioids",
+    "stimulants",
+    "poisonings",
+    "PHAC",
+    "emergency department",
+    "ambulance",
+    "BCEHS"
+  ],
+  "icon": "activity",
+  "url": "/toxicitytrends/",
+  "source": "https://github.com/jsdyer/toxicitytrends",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Health Infobase reports counts and crude rates where available. BC Emergency Health Services publishes annual community call volumes."
   }
 }
